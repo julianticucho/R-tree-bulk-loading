@@ -40,8 +40,13 @@ void experimento_construccion() {
                     printf("Error al leer puntos\n");
                     continue;
                 }
-                int max_nodes = (n / B) * 3 + 10;
+                int max_nodes = n / B + n / (B * B) + 500;
                 Node *nodes = malloc(max_nodes * sizeof(Node));
+                if (!nodes) {
+                    printf("Error al asignar memoria para nodos\n");
+                    free(points);
+                    continue;
+                }
                 int node_count = 0;
                 clock_t start = clock();
                 
