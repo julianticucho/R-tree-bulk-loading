@@ -1,0 +1,9 @@
+main
+*.o
+*.bin
+resultados/*.csv
+resultados/*.bin
+resultados/rtree_*
+
+.ipynb_checkpoints/
+.DS_Store
