@@ -1,7 +1,9 @@
 # Tarea 1: R-tree Bulk-loading
 
 ## Integrantes del grupo
-
+- Julián Proboste
+- Agustín Mancilla
+- Lucas Brule
 
 ## Requisitos y ejecución
 
